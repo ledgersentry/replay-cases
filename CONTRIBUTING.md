@@ -4,7 +4,14 @@ Thank you for helping. You should be able to go from this page to a useful first
 
 ## Set up
 
-There is nothing to run yet. Work here starts when the main tool can read one saved case. To help sooner, look at [ledgersentry/ledgersentry](https://github.com/ledgersentry/ledgersentry).
+You need Python 3.9 or newer. To check your work you also need [Go](https://go.dev/dl/) and a copy of [ledgersentry](https://github.com/ledgersentry/ledgersentry).
+
+### Add a case
+
+1. Work out the final balances with pen and paper.
+2. Add the case to `tools/make.py`, with the numbers and the sum in words.
+3. Run `python3 tools/make.py`.
+4. Run `ledgersentry verify` on the new folder. If it disagrees, find out which one is wrong. Never copy its answer.
 
 ## Pick an issue
 

@@ -1,0 +1,12 @@
+[
+  {
+    "ledger": 101,
+    "changes": [
+      {
+        "kind": "mint",
+        "to": "bola",
+        "amount": "30"
+      }
+    ]
+  }
+]

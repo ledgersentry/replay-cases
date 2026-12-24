@@ -1,0 +1,4 @@
+{
+  "result": "match",
+  "explanation": "ada: 500 - 500 = 0, and an account with nothing is not listed. bola: 0 + 500 = 500."
+}

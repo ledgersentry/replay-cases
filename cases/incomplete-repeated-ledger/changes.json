@@ -1,0 +1,28 @@
+[
+  {
+    "ledger": 101,
+    "changes": []
+  },
+  {
+    "ledger": 102,
+    "changes": []
+  },
+  {
+    "ledger": 102,
+    "changes": []
+  },
+  {
+    "ledger": 103,
+    "changes": [
+      {
+        "kind": "burn",
+        "from": "ada",
+        "amount": "1"
+      }
+    ]
+  },
+  {
+    "ledger": 104,
+    "changes": []
+  }
+]

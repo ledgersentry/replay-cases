@@ -1,0 +1,13 @@
+[
+  {
+    "ledger": 101,
+    "changes": [
+      {
+        "kind": "transfer",
+        "from": "ada",
+        "to": "bola",
+        "amount": "1"
+      }
+    ]
+  }
+]

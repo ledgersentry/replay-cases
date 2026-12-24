@@ -1,0 +1,4 @@
+{
+  "result": "match",
+  "explanation": "ada: 1000 - 300 + 25 = 725. bola: 200 + 300 - 100 = 400. chidi: 50 - 50 = 0. dayo: 75 - 25 = 50."
+}

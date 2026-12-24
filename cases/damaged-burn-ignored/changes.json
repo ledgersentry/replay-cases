@@ -1,0 +1,12 @@
+[
+  {
+    "ledger": 101,
+    "changes": [
+      {
+        "kind": "burn",
+        "from": "ada",
+        "amount": "20"
+      }
+    ]
+  }
+]

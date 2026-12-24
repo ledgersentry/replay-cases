@@ -1,0 +1,12 @@
+[
+  {
+    "ledger": 101,
+    "changes": [
+      {
+        "kind": "clawback",
+        "from": "bola",
+        "amount": "15"
+      }
+    ]
+  }
+]

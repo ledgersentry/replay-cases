@@ -1,0 +1,4 @@
+{
+  "result": "match",
+  "explanation": "ada: 100 - 100 = 0. bola: 0 + 100 - 100 = 0. chidi: 0 + 100 = 100."
+}

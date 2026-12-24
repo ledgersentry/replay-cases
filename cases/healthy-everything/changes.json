@@ -1,0 +1,48 @@
+[
+  {
+    "ledger": 101,
+    "changes": [
+      {
+        "kind": "transfer",
+        "from": "ada",
+        "to": "bola",
+        "amount": "300"
+      },
+      {
+        "kind": "mint",
+        "to": "dayo",
+        "amount": "75"
+      }
+    ]
+  },
+  {
+    "ledger": 102,
+    "changes": []
+  },
+  {
+    "ledger": 103,
+    "changes": [
+      {
+        "kind": "burn",
+        "from": "bola",
+        "amount": "100"
+      },
+      {
+        "kind": "clawback",
+        "from": "chidi",
+        "amount": "50"
+      }
+    ]
+  },
+  {
+    "ledger": 104,
+    "changes": [
+      {
+        "kind": "transfer",
+        "from": "dayo",
+        "to": "ada",
+        "amount": "25"
+      }
+    ]
+  }
+]

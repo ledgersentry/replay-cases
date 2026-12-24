@@ -1,0 +1,11 @@
+{
+  "result": "mismatch",
+  "mismatches": [
+    {
+      "account": "ada",
+      "expected": "480",
+      "found": "500"
+    }
+  ],
+  "explanation": "ada: 500 - 20 = 480. The ledger says 500 for ada."
+}

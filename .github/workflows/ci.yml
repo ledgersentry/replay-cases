@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cases:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The cases match the script that writes them
+        run: python3 tools/make.py && git diff --exit-code cases && test -z "$(git status --porcelain cases)"
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: ledgersentry gives the known answer for every case
+        run: |
+          git clone --depth 1 https://github.com/ledgersentry/ledgersentry /tmp/ledgersentry
+          cd /tmp/ledgersentry && go run ./cmd/ledgersentry verify "$GITHUB_WORKSPACE"/cases/*/
