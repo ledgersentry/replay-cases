@@ -2,7 +2,7 @@
 
 **Small saved pieces of ledger history that any balance checker can be tested against.**
 
-![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/ledgersentry/replay-cases/actions/workflows/ci.yml/badge.svg)](https://github.com/ledgersentry/replay-cases/actions/workflows/ci.yml) ![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 > **Status:** 23 invented cases: 11 healthy, 8 damaged and 4 incomplete. There is no real ledger data yet. The main project is [ledgersentry/ledgersentry](https://github.com/ledgersentry/ledgersentry).
 
@@ -72,6 +72,14 @@ tools/make.py    writes the cases from numbers that were worked out by hand
 ```
 
 Do not edit files in `cases/` directly. Change `tools/make.py` and run `python3 tools/make.py`. GitHub checks that both agree, and that `ledgersentry` gives every known answer.
+
+## Tests
+
+```bash
+python3 tools/make.py   # then "git diff" must show only your change
+```
+
+On GitHub, [ledgersentry](https://github.com/ledgersentry/ledgersentry) must give the known answer for every case.
 
 ## Roadmap
 
