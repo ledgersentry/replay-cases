@@ -2,7 +2,7 @@
 
 **Small saved pieces of ledger history that any balance checker can be tested against.**
 
-[![CI](https://github.com/ledgersentry/replay-cases/actions/workflows/ci.yml/badge.svg)](https://github.com/ledgersentry/replay-cases/actions/workflows/ci.yml) ![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/ledgersentry/replay-cases/actions/workflows/ci.yml/badge.svg)](https://github.com/ledgersentry/replay-cases/actions/workflows/ci.yml) [![Malware check](https://github.com/ledgersentry/replay-cases/actions/workflows/malware.yml/badge.svg)](https://github.com/ledgersentry/replay-cases/actions/workflows/malware.yml) ![Status](https://img.shields.io/badge/status-early%20version-yellow.svg) [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 > **Status:** 23 invented cases: 11 healthy, 8 damaged and 4 incomplete. There is no real ledger data yet. The main project is [ledgersentry/ledgersentry](https://github.com/ledgersentry/ledgersentry).
 
